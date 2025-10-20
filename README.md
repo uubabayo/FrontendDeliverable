@@ -1,4 +1,5 @@
 # FrontendDeliverable
+
 FlexiSaf Internship- Frontend Deliverable
 Array Methods Practice – Flexisaf Internship Deliverable
 
@@ -32,3 +33,15 @@ Example student object with properties and an array of skills
 Output
 
 The webpage dynamically displays results of the above implementations inside styled blocks for clarity.
+
+# Frontend Internship Deliverables
+
+## Week 1 – Advanced JavaScript (Array Methods)
+
+Practiced ES6 array methods and implemented examples in a simple HTML page.  
+🔗 [View Live](https://uubabayo.github.io/FrontendDeliverable/week1/)
+
+## Week 2 – CSS Refresher (Flexbox, Grid & Responsiveness)
+
+Refactored the previous HTML page using Flexbox and CSS Grid layouts for improved responsiveness.  
+🔗 [View Live](https://uubabayo.github.io/FrontendDeliverable/week2/)
