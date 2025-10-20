@@ -1,0 +1,39 @@
+// Import all partials
+@import "variables";
+@import "mixins";
+@import "cards";
+
+body {
+  font-family: $font-stack;
+  background-color: $secondary-color;
+  color: $text-color;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.header {
+  background-color: $primary-color;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom-left-radius: $base-radius;
+  border-bottom-right-radius: $base-radius;
+
+  h1 {
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+.footer {
+  background-color: $primary-color;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top-left-radius: $base-radius;
+  border-top-right-radius: $base-radius;
+}
